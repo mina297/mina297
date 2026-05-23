@@ -27,7 +27,7 @@ const mina = {
   location:   "Cairo, Egypt 🇪🇬",
   university: "Misr International University — MIU",
   major:      "Computer Science, Sophomore",
-  goal:       "Software Engineer, AI Engineer",
+  goal:       "Software Engineer & AI Engineer",
   clubs:      ["MSP Tech Club @ MIU"],
   interests:  ["Algorithms", "Frontend Development", "Problem Solving", "Embedded Systems", "AI"],
   currentlyBuilding: [
@@ -121,14 +121,19 @@ A professor-approved algorithms project for SWE212 comparing **Brute Force Minim
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=mina297&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mina297&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img height="180" src="https://github-stats-alpha.vercel.app/api?username=mina297&cc=22272e&tc=37BCF6&ic=fff&bc=0000" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mina297&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=mina297&theme=tokyonight&hide_border=true" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mina297&theme=tokyonight" />
 
 </div>
 
