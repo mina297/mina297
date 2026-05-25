@@ -140,14 +140,13 @@ A professor-approved algorithms project for SWE212 comparing **Brute Force Minim
 ---
 
 ## 🎓 Education & Certificates
-
-| | |
-|---|---|
-| 🏛️ **Misr International University (MIU)** | B.Sc. Computer Science — Sophomore |
-| 🐍 **ITI** | Python Programming Course |
-| 🌐 **MSP** | Front-End Development Course |
-| 🤝 **MSP Tech Club** | Active Member @ MIU |
-
+| | | |
+|---|---|---|
+| 🏛️ | **Misr International University (MIU)** | B.Sc. Computer Science — Sophomore |
+| 🐍 | **ITI** | Python Programming Course |
+| 🌐 | **MSP** | Front-End Development Course |
+| 🤝 | **MSP Tech Club** | Active Member @ MIU |
+| 🤖 | **Google for Developers × ITI** | [Build with AI: Masr Edition](https://developers.google.com/events/build-with-ai) — 2025 |
 ---
 
 ## 🌐 Languages
