@@ -1,171 +1,158 @@
-<div align="center">
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="assets/hero-mobile.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.svg#still">
+  <source media="(max-width: 1011px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Mina Samaan Zakaria. I build AI and web projects, then check if they really work. Computer science student at Misr International University, Cairo. Open to internships.">
+</picture>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F6E56,100:1D9E75&height=190&section=header&text=Mina%20Samaan%20Zakaria&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=CS%20Student%20%7C%20Software%20Engineer%20in%20the%20Making&descAlignY=58&descSize=18&descColor=9FE1CB" />
+<p>
+<a href="https://www.linkedin.com/in/mina-samaan-zakaria-75a3a6321"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>
+<a href="mailto:minasamaanzakaria@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email minasamaanzakaria@gmail.com"></a>
+</p>
 
-</div>
+I'm in my third year. I lead project teams and coach competitive programming at university. I've also worked as a freelance AI evaluator, so checking answers is a habit: under each main project I say what works and what still doesn't.
 
-<br/>
+<br>
 
-<div align="center">
+<p>
+<a href="https://github.com/mina297/Offside-detection-Project">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="assets/offside-mobile.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/offside.svg#still">
+  <source media="(max-width: 1011px)" srcset="assets/offside-mobile.svg">
+  <img src="assets/offside.svg" width="100%" alt="Offside Detection. A football play is photographed, the players are boxed, a line is drawn at the second-last opponent, and the verdict reads: potential offside. 94.0% of matched players put in the right team, 74.7% F1 score for finding the players.">
+</picture>
+</a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mina-samaan-zakaria-75a3a6321)
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:minasamaanzakaria@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mina297)
+**[Offside Detection](https://github.com/mina297/Offside-detection-Project)** works out the camera's perspective, so it can draw a line that is straight on the pitch but slanted in the photo. I tested it on 129 photos it had never seen. Finding the ball and the goalkeeper is still the weak point, so most photos need a few clicks from you.
 
-</div>
+Built with Python, OpenCV, NumPy and Streamlit.
 
-<br/>
+<p>
+<a href="https://offside-detection-project.streamlit.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-live.svg#still"><img src="assets/btn-live.svg" height="46" alt="Live app: Offside Detection"></picture></a>
+<a href="https://github.com/mina297/Offside-detection-Project"><img src="assets/btn-code.svg" height="46" alt="Code: Offside Detection"></a>
+</p>
 
----
+<br>
 
-## 👋 About Me
+<p>
+<a href="https://github.com/mina297/SentinelNet-AI">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="assets/sentinelnet-mobile.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/sentinelnet.svg#still">
+  <source media="(max-width: 1011px)" srcset="assets/sentinelnet-mobile.svg">
+  <img src="assets/sentinelnet.svg" width="100%" alt="SentinelNet AI. A swarm of dots, each one a group of network connections, sorts itself into five groups. 85.0% of 22,544 test connections were sorted correctly. Found: normal traffic 97%, DoS 86%, probe 91%, R2L 38%, U2R 64%.">
+</picture>
+</a>
+</p>
 
-```ts
-const mina = {
-  name:       "Mina Samaan Zakaria",
-  alias:      "mon",
-  location:   "Cairo, Egypt 🇪🇬",
-  university: "Misr International University — MIU",
-  major:      "Computer Science, Sophomore",
-  goal:       "Software Engineer & AI Engineer",
-  clubs:      ["MSP Tech Club @ MIU"],
-  interests:  ["Algorithms", "Frontend Development", "Problem Solving", "Embedded Systems", "AI"],
-  currentlyBuilding: [
-    "Van der Linde – E-Commerce Web Application (React + Vite)",
-    "Generalized Tic-Tac-Toe Solver – Brute Force vs DP Minimax (C++)",
-  ],
-  openTo:     ["Internships", "Open Source", "Collaborations"],
-  funFact:    "I debug at midnight and listen to podcasts at 4:15 PM ☕",
-};
-```
+**[SentinelNet AI](https://github.com/mina297/SentinelNet-AI)** was our graduation project at the Digital Egypt Pioneers Initiative (DEPI), and I led the four-person team. It explains every prediction with SHAP. The animation uses our real test results: remote break-ins (R2L) are still the hardest to catch.
 
----
+Built with Python, scikit-learn, SHAP, MLflow and Streamlit.
 
-## 🛠️ Tech Stack
+<p>
+<a href="https://sentinelnet-ai-alb7ksci9gbcmcbjcpswmp.streamlit.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-live.svg#still"><img src="assets/btn-live.svg" height="46" alt="Live app: SentinelNet AI"></picture></a>
+<a href="https://github.com/mina297/SentinelNet-AI"><img src="assets/btn-code.svg" height="46" alt="Code: SentinelNet AI"></a>
+</p>
 
-<div align="center">
+<br>
 
-**Languages**
+<p>
+<a href="https://github.com/mina297/MIU-freelance-platform">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="assets/freelance-mobile.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/freelance.svg#still">
+  <source media="(max-width: 1011px)" srcset="assets/freelance-mobile.svg">
+  <img src="assets/freelance.svg" width="100%" alt="MIU Freelance Platform. A client clicks accept twice. The first request creates the order, and the second one gets the same order back. The app then switches to Arabic. Two clicks, one order.">
+</picture>
+</a>
+</p>
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge&logo=assemblyscript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**[MIU Freelance Platform](https://github.com/mina297/MIU-freelance-platform)** is still in progress, and I lead the team. I work on projects, proposals, services, orders and reviews, across the frontend and the backend. The animation shows a rule I built and tested: accept an offer twice, and you still get one order.
 
-**Frameworks & Libraries**
+Built with React, Tailwind CSS, Node.js, Express, PostgreSQL and Prisma.
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![JavaFX](https://img.shields.io/badge/JavaFX-007396?style=for-the-badge&logo=java&logoColor=white)
-![SDL3](https://img.shields.io/badge/SDL3-1A1A2E?style=for-the-badge&logo=c&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+<p>
+<a href="https://github.com/mina297/MIU-freelance-platform"><img src="assets/btn-code.svg" height="46" alt="Code: MIU Freelance Platform"></a>
+</p>
 
-**Databases & Tools**
+<br>
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Orange Data Mining](https://img.shields.io/badge/Orange%20Data%20Mining-FA7D00?style=for-the-badge&logo=python&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+### More projects
 
-**CS Fundamentals & Specializations**
+<p>
+<a href="https://github.com/Mahmoud7111/MIU-Guide"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="assets/tile-miu-guide-mobile.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="assets/tile-miu-guide.svg#still"><source media="(max-width: 1011px)" srcset="assets/tile-miu-guide-mobile.svg"><img src="assets/tile-miu-guide.svg" width="33.33%" alt="MIU Guide: university website and student portal. I built the student portal."></picture></a><!--
+--><a href="https://github.com/Mahmoud7111/Van-Der-Linde-MIU"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="assets/tile-van-der-linde-mobile.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="assets/tile-van-der-linde.svg#still"><source media="(max-width: 1011px)" srcset="assets/tile-van-der-linde-mobile.svg"><img src="assets/tile-van-der-linde.svg" width="33.33%" alt="Van Der Linde: luxury watch store. I built the shop and admin pages."></picture></a><!--
+--><a href="https://github.com/mina297/Hotel-Reservation-System"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="assets/tile-lumastay-mobile.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="assets/tile-lumastay.svg#still"><source media="(max-width: 1011px)" srcset="assets/tile-lumastay-mobile.svg"><img src="assets/tile-lumastay.svg" width="33.33%" alt="LumaStay: hotel booking system in ASP.NET Core. I built hotels and search."></picture></a><!--
+--><a href="https://github.com/sal-mah/ALGO-project"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="assets/tile-tic-tac-toe-mobile.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="assets/tile-tic-tac-toe.svg#still"><source media="(max-width: 1011px)" srcset="assets/tile-tic-tac-toe-mobile.svg"><img src="assets/tile-tic-tac-toe.svg" width="33.33%" alt="Tic-Tac-Toe Solver: brute force against memoized minimax. I built the visualizer and the JavaScript solvers."></picture></a><!--
+--><a href="https://github.com/mina297/DEPI---Mini-Project"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="assets/tile-aftershock-mobile.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="assets/tile-aftershock.svg#still"><source media="(max-width: 1011px)" srcset="assets/tile-aftershock-mobile.svg"><img src="assets/tile-aftershock.svg" width="33.33%" alt="Project Aftershock: sorts 1,115 real earthquake records. I built the data pipeline."></picture></a><!--
+--><a href="https://github.com/mina297/digital-clock-logic-design"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="assets/tile-digital-clock-mobile.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="assets/tile-digital-clock.svg#still"><source media="(max-width: 1011px)" srcset="assets/tile-digital-clock-mobile.svg"><img src="assets/tile-digital-clock.svg" width="33.33%" alt="Digital Clock: a 12-hour clock made from logic gates, plus an Arduino alarm clock."></picture></a>
+</p>
 
-![Data Structures](https://img.shields.io/badge/Data%20Structures-0F6E56?style=for-the-badge)
-![Algorithms](https://img.shields.io/badge/Algorithms-0F6E56?style=for-the-badge)
-![OOP](https://img.shields.io/badge/OOP-0F6E56?style=for-the-badge)
-![Dynamic Programming](https://img.shields.io/badge/Dynamic%20Programming-085041?style=for-the-badge)
-![Minimax & Game Trees](https://img.shields.io/badge/Minimax%20%26%20Game%20Trees-085041?style=for-the-badge)
-![Computer Networking](https://img.shields.io/badge/Computer%20Networking-085041?style=for-the-badge)
-![Embedded Systems](https://img.shields.io/badge/Embedded%20Systems-085041?style=for-the-badge)
-![Responsive Web Design](https://img.shields.io/badge/Responsive%20Web%20Design-085041?style=for-the-badge)
+MIU Guide finished in the top 3 of 15+ teams at the MSP Tech Club hackathon. You can also [visit Van Der Linde](https://van-der-linde1.vercel.app/).
 
-</div>
+<details>
+<summary>Earlier course projects</summary>
 
----
+- [Smart Irrigation](https://github.com/mina297/Smart-Irrigation-System-Assembly-and-Arduino): the same logic written for Arduino and in 8086 Assembly
+- [Enterprise Network](https://github.com/mina297/Computer-Networks-Project): a campus, a branch and a home network in Packet Tracer
+- [Snake](https://github.com/mina297/Snake-Game): C++ and SDL3, with a linked list as the snake's body
+- [Java E-Commerce](https://github.com/mina297/Java-Ecommerce-System): the core classes of a store with three user roles
 
-## 🚀 Featured Projects
+</details>
 
-### 🛒 Van der Linde – E-Commerce Web Application
-> **React · Vite · React Router · Framer Motion · Custom Hooks**
+<br>
 
-A full-featured luxury watch e-commerce frontend. My role as **Dev 2** covers the entire Shop & Product domain — `ProductCard`, `ProductGrid`, `ProductFilter`, shop pages, and admin panels — built with a strict service-layer architecture, `PageTransition` wrappers, and URL search params for filter state management.
+### Experience
 
----
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="assets/experience-mobile.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/experience.svg#still">
+  <source media="(max-width: 1011px)" srcset="assets/experience-mobile.svg">
+  <img src="assets/experience.svg" width="100%" alt="Six roles in six months, July to December 2026. The same details are listed as text below.">
+</picture>
+</p>
 
-### 🎓 MIU Guide – Website and Student Portal Application
-> **React · Vite · Context API · Custom Hooks**
+<details>
+<summary>Experience as text</summary>
 
-A university companion app with a public-facing website and a full student portal. My role as **Dev 3** covered the complete logic and service layer — utility files, custom hooks, and portal pages including Dashboard, GPA tracker, Attendance, Exams, Schedule, and Calendar. Also diagnosed and fixed critical infinite re-render bugs beyond the assigned scope.
+- **Freelance AI evaluator**, Outlier, Nov to Dec 2026
+- **Software Development Co-Head**, MSP Tech Club MIU, since Sep 2026
+- **Technical Coaches Co-Head**, ACPC Club MIU, since Sep 2026
+- **Software developer intern**, MCV, Aug to Sep 2026
+- **Full-stack developer intern**, El-Zatuna, Jul to Sep 2026
+- **Data scientist trainee**, Digital Egypt Pioneers Initiative (DEPI), Jul to Dec 2026
+- **Honorable mention**, ICPC ECPC qualifications, 13 Aug 2026, with Team Namespace
 
----
+</details>
 
-### ♟️ Generalized Tic-Tac-Toe Solver
-> **C++ · Minimax · Dynamic Programming · Complexity Analysis**
+<br>
 
-A professor-approved algorithms project for SWE212 comparing **Brute Force Minimax** vs **DP Memoized Minimax** on an N×N board. Role: sole developer — responsible for board representation, game tree search, memoization layer, and performance benchmarking between both approaches.
+### Tools
 
----
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="assets/tools-mobile.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/tools.svg#still">
+  <source media="(max-width: 1011px)" srcset="assets/tools-mobile.svg">
+  <img src="assets/tools.svg" width="100%" alt="The languages, AI and data tools, web frameworks and databases I use. The same list is given as text below.">
+</picture>
+</p>
 
-## 📊 GitHub Stats
+<details>
+<summary>Tools as text</summary>
 
-<div align="center">
+- **Languages:** Python, JavaScript, C++, C#, Java, SQL
+- **AI and data:** scikit-learn, pandas, NumPy, OpenCV, SHAP, MLflow, Streamlit
+- **Web:** React, Tailwind CSS, Node.js, Express, ASP.NET Core
+- **Databases:** PostgreSQL, Prisma, MongoDB, SQL Server
 
-<img height="180" src="https://github-stats-alpha.vercel.app/api?username=mina297&cc=22272e&tc=37BCF6&ic=fff&bc=0000" />
+</details>
 
-</div>
+<br>
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=mina297&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mina297&theme=tokyonight" />
-
-</div>
-
----
-
-## 🎓 Education & Certificates
-| | | |
-|---|---|---|
-| 🏛️ | **Misr International University (MIU)** | B.Sc. Computer Science — Sophomore |
-| 🐍 | **ITI** | Python Programming Course |
-| 🌐 | **MSP** | Front-End Development Course |
-| 🤝 | **MSP Tech Club** | Active Member @ MIU |
-| 🤖 | **Google for Developers × ITI** | [Build with AI: Masr Edition](https://developers.google.com/events/build-with-ai) — 2025 |
----
-
-## 🌐 Languages
-
-![Arabic](https://img.shields.io/badge/Arabic-Native-0F6E56?style=for-the-badge)
-![English](https://img.shields.io/badge/English-Fluent-1D9E75?style=for-the-badge)
-
----
-
-<div align="center">
-
-*"The best code is written after midnight."* 🌙
-
-[![LinkedIn](https://img.shields.io/badge/Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mina-samaan-zakaria-75a3a6321)
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F6E56,100:1D9E75&height=100&section=footer" />
-</div>
+<sub>I debug at midnight and listen to podcasts at 4:15 PM.</sub>
